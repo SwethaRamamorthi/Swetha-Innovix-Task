@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+data/
+.DS_Store
+# package-lock.json (Keep for consistency)
+
